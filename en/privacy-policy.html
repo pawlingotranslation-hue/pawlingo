@@ -8,7 +8,7 @@ h2{font-size:18px;margin:34px 0 10px;color:#3E28A3}h3{font-size:16px;margin:20px
 footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:#6B6780;font-size:14px}footer a{margin-right:14px}</style></head>
 <body><header><a href="../index.html" aria-label="Pawlingo home page"><img src="../logo.png" alt="Pawlingo"></a></header>
 <main><div class="card"><h1>PAWLINGO – PRIVACY POLICY</h1>
-<p class="date">Last updated: December 29, 2026</p>
+<p class="date">Last updated: December 31, 2026</p>
 <h2>1. DATA CONTROLLER AND SCOPE</h2>
 <p>This text explains how we process your personal data when you use the Pawlingo mobile app (the &quot;App&quot;). It is also the information notice required under Turkish Personal Data Protection Law No. 6698 (&quot;KVKK&quot;).</p>
 <p>Data controller: Ebubekir Yüksel (sole proprietorship), Istanbul / Türkiye<br>
@@ -27,9 +27,11 @@ Email: <a href="mailto:pawlingo.translation@gmail.com">pawlingo.translation@gmai
 <li>Acceptance records: The versions of the Terms of Use and Privacy Policy you accepted and the time of acceptance.</li>
 <li>Support messages: The message you send us and your email address.</li>
 <li>Device and performance: Device model, operating system, App version, IP address, installation ID, launch and network request times, processor and memory use, and error logs.</li>
+<li>Notification token: If you allowed notifications, the token created so that we can send remote notifications to your device. It is obtained in version 1.2.6 and later versions of the App. We do not add the token to your account record.</li>
 <li>Advertising data: Advertising ID (if you allowed it), ad interactions and approximate location derived from your IP address. We do not collect GPS location.</li>
+<li>Ad measurement data (only on iPhone and if you gave App Tracking permission): The fact that the App was installed or opened, session length and the fact that a new account was created, together with device information. It is sent to Meta in version 1.2.10 and later versions. Details are in section 7.</li>
 </ul>
-<p>Your ready phrase credits are kept on your device. Reminder notifications are also set up locally on your device. We do not collect a notification token for this.</p>
+<p>Your ready phrase credits are kept on your device. Credit renewal and daily reminder notifications are also set up locally on your device. The notification token is used only for announcements we send remotely.</p>
 <h2>3. PURPOSES AND LEGAL BASES</h2>
 <ul>
 <li>Creating an account, signing in and keeping acceptance records: Entering into and performing the contract, and legal obligation.</li>
@@ -37,7 +39,9 @@ Email: <a href="mailto:pawlingo.translation@gmail.com">pawlingo.translation@gmai
 <li>Managing credits, ad rewards and subscriptions: Performing the contract.</li>
 <li>Answering support requests: Performing the contract and legitimate interest.</li>
 <li>Fixing errors, performance, security and preventing abuse: Legitimate interest.</li>
+<li>Sending notifications about new App features and service announcements: Legitimate interest. They are sent only if you allowed notifications on your device.</li>
 <li>Showing personalized ads: Explicit consent.</li>
+<li>Measuring with Meta the installs and sign-ups that come from our ads: Explicit consent. This is done only if you gave App Tracking permission.</li>
 <li>Meeting legal obligations: Requirement by law and legal obligation.</li>
 </ul>
 <p>We collect your data electronically while you use the App. We do not sell your data for money.</p>
@@ -52,10 +56,11 @@ Email: <a href="mailto:pawlingo.translation@gmail.com">pawlingo.translation@gmai
 <p>We recommend that you do not share private or sensitive information in your recording. If the voice or image of other people is in a recording, get their permission first.</p>
 <h2>5. SERVICE PROVIDERS AND INTERNATIONAL TRANSFERS</h2>
 <ul>
-<li>Google Firebase and Google Cloud: Sign-in, email verification and password reset, data and file storage, server operations and performance measurement. Server operations run in the European Union (Belgium); some components are global.</li>
+<li>Google Firebase and Google Cloud: Sign-in, email verification and password reset, data and file storage, server operations, performance measurement and sending remote notifications (Firebase Cloud Messaging). Server operations run in the European Union (Belgium); some components are global.</li>
 <li>Google Gemini API: Audio, video and text analysis, and reading aloud. Google&#x27;s global infrastructure, including the USA.</li>
 <li>Google AdMob: Showing ads to free users and verifying rewards. Google&#x27;s global infrastructure.</li>
-<li>Apple and Google Play: Sign-in, purchases and subscriptions. The infrastructure of the relevant company.</li>
+<li>Meta (Facebook): Measuring installs and sign-ups that come from our ads. Only on iPhone and if you gave App Tracking permission. Meta&#x27;s global infrastructure, including the USA.</li>
+<li>Apple and Google Play: Sign-in, purchases and subscriptions. Remote notifications are delivered to iPhone through Apple&#x27;s notification service (APNs). The infrastructure of the relevant company.</li>
 <li>RevenueCat: Tracking subscription status. USA.</li>
 </ul>
 <p>Data may be processed on the servers of these services outside your country. Transfers outside Türkiye are based on standard contracts and other appropriate safeguards under Article 9 of the KVKK and, where these are not available, on the cases permitted by law or your explicit consent.</p>
@@ -68,26 +73,44 @@ Email: <a href="mailto:pawlingo.translation@gmail.com">pawlingo.translation@gmai
 <li>Account, pet, credit and acceptance information: As long as your account is open.</li>
 <li>Support messages: 1 year. If you delete your account earlier, they are deleted with your account.</li>
 <li>Reward verification codes: 2 days. Reward transaction records: 30 days. If you delete your account, both are deleted with your account.</li>
+<li>Notification token: As long as notification permission is on. If you turn it off, the token is deleted the next time you open the App. If you remove the App, the token becomes invalid.</li>
+<li>Installation ID: Firebase keeps this ID until its deletion is requested. After the request, it removes the ID from its systems and backups within 180 days at the latest.</li>
 <li>Performance data: Up to 60 days by Firebase. Records associated with an IP address are kept for up to 30 days.</li>
+<li>Ad measurement data sent to Meta: For the period Meta sets in its own terms and privacy policy.</li>
 <li>Error and security logs: Up to 90 days.</li>
 <li>Subscription and transaction records: For the period required by tax and commercial law.</li>
 </ul>
-<p>When you delete your account, the data linked to your account is deleted from our systems and from RevenueCat. Apple and Google may continue to keep purchase records under their own rules. We delete, destroy or anonymize data whose retention period has ended.</p>
-<h2>7. ADS</h2>
+<p>When you delete your account, the data linked to your account is deleted from our systems and from RevenueCat. Apple and Google may continue to keep purchase records under their own rules. Because the measurement data sent to Meta does not include your account ID, deleting your account does not delete that data. We delete, destroy or anonymize data whose retention period has ended.</p>
+<h2>7. ADS AND AD MEASUREMENT</h2>
 <p>We show banner and rewarded ads to free users with Google AdMob. We do not show ads to Pati PRO subscribers.</p>
 <p>To deliver and measure ads, AdMob processes device information, approximate location derived from your IP address, ad interactions and, if you allowed it, your advertising ID. On iPhone, App Tracking permission is requested to access the advertising ID. If you do not give permission, you can continue to use the App, but ads may be less relevant to you.</p>
 <p>In the European Economic Area, the United Kingdom and Switzerland, a separate consent window is shown for your ad choices. Where available, you can change your choice in Profile → Ad privacy choices.</p>
 <p>With rewarded ads, a one-time code is sent together with the ad. We do not send your account ID, name or email to Google for reward verification.</p>
 <p>You can see how Google uses data at: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+<p>Ad measurement with Meta: To understand how many installs and sign-ups come from the ads we run on Meta platforms such as Facebook and Instagram, we use Meta&#x27;s software tool (SDK) in the iPhone version of the App. This tool runs only if you gave App Tracking permission. If you do not give permission, or have not been asked yet, the tool does not start and we do not send data to Meta. This tool does not show ads in the App. Measurement may also run for Pati PRO subscribers. We do not send data to Meta from the Android version.</p>
+<p>If you gave permission, the following data is sent to Meta:</p>
+<ul>
+<li>The fact that the App was installed and opened, the install time and session length.</li>
+<li>The fact that a new account was created. Whose account it is is not sent.</li>
+<li>Device model, iOS and App version, language, time zone, mobile carrier, screen and hardware information, and IP address.</li>
+<li>Your advertising ID (IDFA) and a random ID that the Meta tool creates for this installation.</li>
+<li>The status of your App Tracking permission.</li>
+<li>The Meta tool&#x27;s own error logs.</li>
+</ul>
+<p>We do not send Meta your name, email address, phone number, Pawlingo user ID, pet information, audio, videos and photos, translations, or purchase, subscription or trial information.</p>
+<p>In the European Economic Area, the United Kingdom and Switzerland, or when your region cannot be determined, the Meta tool does not run even if you gave permission, and we do not send data to Meta.</p>
+<p>Apple&#x27;s SKAdNetwork system: Apple may also be notified, through this system on your device, that the App was installed. Apple tells the ad network whether an ad led to an install through a summary notification that does not identify you or your device. This notification does not depend on App Tracking permission, may also be made when you do not give permission, and does not require us to send data to Meta.</p>
+<p>Turning off permission: On your iPhone, you can turn off permission for Pawlingo in Settings → Privacy &amp; Security → Tracking. If you turn it off, we do not send new measurement data to Meta. Turning off permission or removing the App does not delete data that was sent earlier.</p>
+<p>You can see how Meta uses data at: <a href="https://www.facebook.com/privacy/policy/">https://www.facebook.com/privacy/policy/</a></p>
 <h2>8. DEVICE PERMISSIONS</h2>
 <ul>
 <li>Microphone: To record your pet&#x27;s sound and, in the &quot;You say it&quot; feature, your own voice.</li>
 <li>Camera: To record a video of your pet.</li>
 <li>Photos: To choose videos and photos and to save share videos.</li>
-<li>Notifications: For credit renewal and daily reminders.</li>
-<li>App tracking: For personalized ads.</li>
+<li>Notifications: For credit renewal, daily reminders and App announcements.</li>
+<li>App tracking: For personalized ads and to measure installs that come from our ads.</li>
 </ul>
-<p>You can turn off permissions in your device settings at any time. You can also change your notification preferences in the App.</p>
+<p>You can turn off permissions in your device settings at any time. You can also change your reminder preferences in the App. To stop announcement notifications, turn off notification permission for Pawlingo in your device settings.</p>
 <h2>9. CHILDREN</h2>
 <p>The App is not directed at children under 13 and we do not knowingly collect data from them. If we become aware of such a case, we delete the data. People under 18 must use the App with permission from a parent or guardian. If you think your child has given us data, write to <a href="mailto:pawlingo.translation@gmail.com">pawlingo.translation@gmail.com</a>.</p>
 <h2>10. SECURITY</h2>
